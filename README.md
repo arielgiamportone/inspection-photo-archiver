@@ -1,3 +1,7 @@
+<img src="assets/banner.webp" width="100%" alt="inspection-photo-archiver banner"/>
+
+<p align="center"><b>English</b> · <a href="README.es.md">Español</a></p>
+
 # Inspection Photo Archiver
 
 A 24/7 desktop service that watches cloud-synced folders for inspection exports, downloads the photo
